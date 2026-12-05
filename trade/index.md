@@ -58,14 +58,14 @@ kendiliğinden silinir.
 
 ## Hesap silme {#hesap-silme}
 FAI Trade hesabını ve bütün verilerini iki yoldan silebilirsin:
-1. **Uygulamada:** Ayarlar › Hesap › Hesabımı sil. Onaylayınca hesap ve veriler hemen silinir (geri alınamaz).
+1. **Uygulamada ya da web panelinde:** Ayarlar › Hesap › Hesabımı sil. Onaylayınca hesap ve veriler hemen silinir (geri alınamaz).
 2. **Uygulama telefonunda değilse:** hesabının e-posta adresinden (ya da Telegram ile girdiysen Telegram kullanıcı adınla)
    **faisoftware.support@gmail.com** adresine "FAI Trade hesabımı sil" yaz. İstek en geç 30 gün içinde yerine getirilir
    ve sana yanıtla bildirilir.
 
 **Silinenler:** FAI Trade üyeliğin ve giriş bağlantıların (Telegram, Google), oturumlar ve cihaz kayıtları, bildirim kaydı,
 işlem günlüğü (işlemler, notlar, mental kayıt, ön kontrol), içe aktarılan dosyalar, portföy, planlar ve kurulumlar, çizimler,
-takip listeleri, haber takip listesi, ayarlar, geri bildirim mesajları.
+takip listeleri, haber takip listesi, Pratik turları ve Forward Testler, bildirim ve alarm kayıtları, ayarlar, geri bildirim mesajları.
 **Kalanlar:** hiçbir kişisel kayıt kalmaz. Aynı FAI Hesap'la başka bir FAI uygulaması (ör. TRIARC) kullanıyorsan o uygulamanın
 verisi ve ortak hesap girişin o uygulamadan ayrıca silinir. Sunucu yedeklerindeki kopyalar en geç 30 gün içinde silinir.
 
@@ -112,13 +112,13 @@ the price of the asset you chose; screen content is not read); internet.
 while your account is open and deleted when you delete it; backup copies expire within 30 days.
 
 ## Account deletion {#account-deletion}
-1. **In the app:** Settings › Account › Delete my account. After you confirm, the account and its data are deleted at once
+1. **In the app or the web panel:** Settings › Account › Delete my account. After you confirm, the account and its data are deleted at once
    (cannot be undone).
 2. **Without the app:** email **faisoftware.support@gmail.com** from your account's email address (or with your Telegram
    username if you signed in with Telegram) with "Delete my FAI Trade account". Done within 30 days; you get a reply.
 
 Deleted: your FAI Trade membership and sign-in links (Telegram, Google), sessions and devices, notification token, trading journal,
-imported files, portfolio, plans and setups, drawings, watchlists, news follow list, settings, feedback messages. Nothing personal is
+imported files, portfolio, plans and setups, drawings, watchlists, news follow list, Practice rounds and Forward Tests, notification and alert records, settings, feedback messages. Nothing personal is
 kept. If you use another FAI app (e.g. TRIARC) with the same FAI Hesap, that app's data and the shared sign-in are deleted from that
 app separately. Backup copies expire within 30 days.
 
