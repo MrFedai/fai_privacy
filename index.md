@@ -8,6 +8,7 @@ title: FAI Software — Gizlilik politikaları / Privacy policies
 |---|---|---|
 | FAI Player | `com.faisoftware.player` | [player/](player/) |
 | FAI PolyDEV | web | [polydev/](polydev/) · [Veri silme / Data deletion](polydev/#hesap-silme) |
+| FAI PolyGOT | web | [polygot/](polygot/) · [Veri silme / Data deletion](polygot/#hesap-silme) |
 | FAI Trade | `com.faisoftware.faitrade` | [trade/](trade/) · [Hesap silme / Account deletion](trade/#hesap-silme) |
 | Takva | `com.faisoftware.takva` | [takva/](takva/) |
 | TRIARC | `com.faisoftware.triarc` | [triarc/](triarc/) · [Hesap silme / Account deletion](triarc/#hesap-silme) |
