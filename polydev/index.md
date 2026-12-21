@@ -43,9 +43,9 @@ Bağlantı şifrelidir (HTTPS). Veriler sen silene ya da FAI hesabın silinene k
 30 gün içinde silinir.
 
 ## Verini silme {#hesap-silme}
-1. **Sunucudaki veri:** Profil › Hesap › **Sunucudaki verimi sil**. İlerlemen, profil bilgilerin, kaydedilen kodun ve adın hemen
+1. **Sunucudaki veri:** Ayarlar › Hesap › **Sunucudaki verimi sil**. İlerlemen, profil bilgilerin, kaydedilen kodun ve adın hemen
    silinir, bütün PolyDEV oturumların kapanır (geri alınamaz). Yalnız kimlik numaran ve içeriksiz bir sürüm sayacı kalır.
-2. **Tarayıcıdaki veri:** Profil › Sıfırla (girişliysen sunucudaki ilerlemen de sıfırlanır), ya da çıkışta "Bu cihazdaki veriyi de sil".
+2. **Tarayıcıdaki veri:** Ayarlar › Veriler › Sıfırla (girişliysen sunucudaki ilerlemen de sıfırlanır), ya da çıkışta "Bu cihazdaki veriyi de sil".
 3. **Kimlik numarası ve FAI hesabı dahil her şey:** hesabının e-posta adresinden **faisoftware.support@gmail.com** adresine
    "FAI PolyDEV hesabımı sil" yaz. İstek en geç 30 gün içinde yerine getirilir ve sana yanıtla bildirilir. Ortak FAI hesabı
    silinirse o hesapla kullandığın öbür FAI uygulamaları da etkilenir.
@@ -91,9 +91,9 @@ to Google. Tailscale: carries the connection to the server; the content passes e
 Backup copies are deleted within 30 days.
 
 ## Deleting your data {#account-deletion}
-1. **On the server:** Profile › Account › **Delete my data on the server**. Your progress, profile details, saved code and name are
+1. **On the server:** Settings › Account › **Delete my data on the server**. Your progress, profile details, saved code and name are
    deleted at once and all your PolyDEV sessions are closed (cannot be undone). Only your ID number and an empty version counter remain.
-2. **In the browser:** Profile › Reset (if you are signed in, your progress on the server is reset too), or "Also delete the data on
+2. **In the browser:** Settings › Data › Reset (if you are signed in, your progress on the server is reset too), or "Also delete the data on
    this device" when signing out.
 3. **Everything, including the ID number and the FAI account:** email **faisoftware.support@gmail.com** from your account's email
    address with "Delete my FAI PolyDEV account". Done within 30 days; you get a reply. Deleting the shared FAI account also affects
