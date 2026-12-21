@@ -34,7 +34,7 @@ Bu veriler yalnız ilerlemeni saklamak ve cihazların arasında eşitlemek için
 
 ## Kimlerle paylaşılır
 Kimseye satılmaz. Yalnız işlevin gerektirdiği hizmetler aracı olur:
-- **Google:** Google ile giriş. Giriş açıksa ve girişli değilsen Profil sayfası Google'ın giriş düğmesini yükler; Google bu sırada
+- **Google:** Google ile giriş. Giriş açıksa ve girişli değilsen Ayarlar sayfası Google'ın giriş düğmesini yükler; Google bu sırada
   IP adresini ve tarayıcı bilgini görebilir. Ders ilerlemen ve kodun Google'a gönderilmez.
 - **Tailscale:** bağlantıyı sunucuya iletir. İçerik şifreli geçer.
 
@@ -83,7 +83,7 @@ is used only to keep your progress and sync it between your devices.
 **Cookies and IP address.** Only two cookies: your language (`polydev-locale`) and, if you sign in, your session (`polydev_s`). No
 tracking cookies. Your IP address is held briefly in memory for rate limits; PolyDEV does not write it to disk or logs.
 
-**Sharing.** Only the services the features need. Google: Google sign-in; if sign-in is available and you are signed out, the Profile
+**Sharing.** Only the services the features need. Google: Google sign-in; if sign-in is available and you are signed out, the Settings
 page loads Google's sign-in button, and Google can then see your IP address and browser details. Your progress and code are not sent
 to Google. Tailscale: carries the connection to the server; the content passes encrypted.
 
