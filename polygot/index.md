@@ -1,8 +1,8 @@
 ---
-title: FAI PolyGOT Gizlilik Politikası / Privacy Policy (sürüm 0.4.4, Aralık 2026)
+title: FAI PolyGOT Gizlilik Politikası / Privacy Policy (sürüm 0.5.0, Aralık 2026)
 ---
 
-# FAI PolyGOT Gizlilik Politikası (sürüm 0.4.4, Aralık 2026)
+# FAI PolyGOT Gizlilik Politikası (sürüm 0.5.0, Aralık 2026)
 
 FAI PolyGOT dil öğrenme uygulamasıdır (web). Kullanmak için **Google ile giriş gerekir**. İlerlemen, tercihlerin ve kelime
 kartların FAI'nin kendi sunucusunda, hesabında saklanır. Verilerin satılmaz, reklam ya da profil çıkarmak için kullanılmaz.
@@ -51,10 +51,15 @@ Kimseye satılmaz. Yalnız işlevin gerektirdiği hizmetler aracı olur:
 Bağlantı şifrelidir (HTTPS). Veriler hesabın silinene kadar saklanır. Sunucu yedekleri günlük alınır ve yaklaşık 14 gün sonra silinir.
 
 ## Verini silme {#hesap-silme}
-1. **Sunucudaki veri ve hesap:** hesabının e-posta adresinden **faisoftware.support@gmail.com** adresine "FAI PolyGOT hesabımı sil" yaz.
-   Hesabın, tercihlerin, çalışma geçmişin ve kelimelerin silinir. İstek en geç 30 gün içinde yerine getirilir ve sana yanıtla bildirilir.
-   Ortak FAI hesabı silinirse o hesapla kullandığın öbür FAI uygulamaları da etkilenir.
-2. **Tarayıcıdaki veri:** tarayıcının ayarlarından bu sitenin verilerini sil.
+1. **Uygulamadan, hemen:** Ayarlar › Veriler › **Hesabımı ve bütün verimi sil**. Onayladığında PolyGOT hesabın, tercihlerin, çalışma
+   geçmişin, kelimelerin ve bütün cihazlardaki oturumların sunucudan silinir; bu tarayıcıdaki yarım dersler ve bekleyen kayıtlar da
+   kalkar. Geri alınamaz.
+2. **E-postayla:** uygulamaya giremiyorsan hesabının e-posta adresinden **faisoftware.support@gmail.com** adresine "FAI PolyGOT hesabımı
+   sil" yaz. İstek en geç 30 gün içinde yerine getirilir ve sana yanıtla bildirilir.
+3. **Ortak FAI hesabı:** yukarıdaki iki yol onu silmez; aynı Google hesabıyla yeniden girersen PolyGOT boş bir hesapla açılır. FAI
+   hesabını da sildirmek istersen e-postada belirt: o hesapla kullandığın öbür FAI uygulamaları da etkilenir.
+4. **Yedekler:** silinen veriler günlük yedeklerden yaklaşık 14 gün içinde kalkar.
+5. **Tarayıcıdaki kalan veri** (dil seçimi, hesapsız eski kayıt): tarayıcının ayarlarından bu sitenin verilerini sil.
 
 ## Değişiklikler ve iletişim
 Politika değişirse bu sayfa güncellenir ve başlıktaki tarih değişir.
@@ -64,7 +69,7 @@ Politika değişirse bu sayfa güncellenir ve başlıktaki tarih değişir.
 
 # English {#english}
 
-## FAI PolyGOT Privacy Policy (version 0.4.4, December 2026)
+## FAI PolyGOT Privacy Policy (version 0.5.0, December 2026)
 
 FAI PolyGOT is a language learning app (web). Using it **requires signing in with Google**. Your progress, preferences and word cards
 are stored in your account on FAI's own server. Your data is not sold and not used for ads or profiling. The app has no ads and no
@@ -105,9 +110,14 @@ when you use the AI features above. Tailscale: carries the connection to the ser
 and deleted after about 14 days.
 
 ## Deleting your data {#account-deletion}
-1. **Server data and account:** email **faisoftware.support@gmail.com** from your account's email address with "Delete my FAI PolyGOT
-   account". Your account, preferences, study history and words are deleted. Done within 30 days; you get a reply. Deleting the shared FAI
-   account also affects other FAI apps you use with it.
-2. **Data in the browser:** clear this site's data in your browser settings.
+1. **In the app, right away:** Settings › Data › **Delete my account and all my data**.
+   Once you confirm, your PolyGOT account, preferences, study history, words and the sessions on all your devices are deleted from the
+   server; unfinished lessons and unsent records in this browser are removed too. This can't be undone.
+2. **By email:** if you can't sign in, write "Delete my FAI PolyGOT account" from your account's email address to
+   **faisoftware.support@gmail.com**. We complete the request within 30 days and confirm it by reply.
+3. **Shared FAI account:** neither way deletes it; signing in again with the same Google account opens an empty PolyGOT account. To delete
+   the FAI account as well, say so in your email: other FAI apps you use with it are affected.
+4. **Backups:** deleted data leaves the daily backups within about 14 days.
+5. **What remains in the browser** (language choice, old records without an account): clear this site's data in your browser settings.
 
 Contact: faisoftware.support@gmail.com
