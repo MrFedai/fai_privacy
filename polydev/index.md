@@ -1,10 +1,10 @@
 ---
-title: FAI PolyDEV Gizlilik Politikası / Privacy Policy (sürüm 0.3.0, Aralık 2026)
+title: FAI PolyDEV Gizlilik Politikası / Privacy Policy (sürüm 1.0.0, Aralık 2026)
 ---
 
-# FAI PolyDEV Gizlilik Politikası (sürüm 0.3.0, Aralık 2026)
+# FAI PolyDEV Gizlilik Politikası (sürüm 1.0.0, Aralık 2026)
 
-FAI PolyDEV 13 dilde yazılım öğrenme platformudur (web). Hesap **isteğe bağlıdır**: giriş yapmadan bütün uygulama çalışır ve
+FAI PolyDEV 13 dilde yazılım öğrenme platformudur (web ve Android). Hesap **isteğe bağlıdır**: giriş yapmadan bütün uygulama çalışır ve
 ilerlemen yalnız tarayıcında durur. **Giriş yaparsan ilerlemen, profil bilgilerin ve kaydedilen kodun FAI'nin kendi sunucusunda
 saklanır.** Verilerin satılmaz, reklam ya da profil çıkarmak için kullanılmaz. Uygulamada reklam ve analiz / izleme aracı yoktur.
 
@@ -12,8 +12,9 @@ saklanır.** Verilerin satılmaz, reklam ya da profil çıkarmak için kullanıl
 
 ## Giriş yapmadan
 - İlerlemen, profil bilgilerin, yazdığın kod ve ayarların yalnız tarayıcında tutulur; FAI'ye gönderilmez.
-- Tek istisna: **Çalıştır**'a bastığında bazı dillerin (Python, SQL, Bash, C, Assembly, Go, Rust, Swift, Dart) kodu çalıştırılmak için
-  sunucuya gider. Kod kimliğinle eşleştirilmez, saklanmaz, günlüğe yazılmaz. JavaScript, TypeScript, HTML ve CSS tarayıcında çalışır.
+- Tek istisna: **Çalıştır**'a bastığında bazı dillerin (Python, SQL, Bash, C, Assembly) kodu ve programa yazdığın girdi
+  çalıştırılmak için sunucuya gider. Kod ve girdi kimliğinle eşleştirilmez, saklanmaz, günlüğe yazılmaz. Girdi tarayıcında da
+  saklanmaz. JavaScript, TypeScript, HTML ve CSS tarayıcında çalışır.
 
 ## Giriş yaparsan sunucuda ne saklanır
 - **Hesap:** adın ve FAI Hesap kimlik numaran. Giriş Google ile, FAI Hesap üzerinden yapılır (FAI uygulamalarının ortak hesabı);
@@ -58,15 +59,16 @@ Politika değişirse bu sayfa güncellenir ve başlıktaki tarih değişir.
 
 # English {#english}
 
-## FAI PolyDEV Privacy Policy (version 0.3.0, December 2026)
+## FAI PolyDEV Privacy Policy (version 1.0.0, December 2026)
 
-FAI PolyDEV is a platform for learning to code in 13 languages (web). An account is **optional**: the whole app works without
+FAI PolyDEV is a platform for learning to code in 13 languages (web and Android). An account is **optional**: the whole app works without
 signing in, and your progress then stays in your browser only. **If you sign in, your progress, profile details and saved code are
 stored on FAI's own server.** Your data is not sold and not used for ads or profiling. The app has no ads and no analytics or tracking.
 
 **Without signing in.** Progress, profile details, code and settings are kept only in your browser and are not sent to FAI. One
-exception: when you press **Run**, code in some languages (Python, SQL, Bash, C, Assembly, Go, Rust, Swift, Dart) goes to the server
-to be run. It is not linked to your identity, not stored and not logged. JavaScript, TypeScript, HTML and CSS run in your browser.
+exception: when you press **Run**, code in some languages (Python, SQL, Bash, C, Assembly) and the input you typed for the
+program go to the server to be run. They are not linked to your identity, not stored and not logged. The input is not stored in your
+browser either. JavaScript, TypeScript, HTML and CSS run in your browser.
 
 **Stored on the server if you sign in.**
 - Account: your name and FAI Hesap ID number. Sign-in uses Google through FAI Hesap, the shared account of FAI apps; your Google
