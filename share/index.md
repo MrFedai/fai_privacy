@@ -10,7 +10,7 @@ Son güncelleme / Last updated: 27.12.2026
 
 ## Türkçe
 
-FAI Share (`com.fai.share`), kendi cihazların arasında ekran, ses ve dosya paylaşır. Geliştirici: FAI Software. Hesap yoktur; reklam, analiz ya da
+FAI Share (`com.faisoftware.share`), kendi cihazların arasında ekran, ses ve dosya paylaşır. Geliştirici: FAI Software. Hesap yoktur; reklam, analiz ya da
 çökme raporlama servisi eklenmemiştir. Ekranın, sesin ve dosyaların bize ulaşmaz. Tek istisna aşağıda: QR kod okuyucusunun (Google ML Kit)
 Google'a yolladığı teknik tanılama verisi.
 
@@ -51,7 +51,7 @@ Politika değişirse bu sayfa ve üstteki tarih güncellenir. Soru ve istekler: 
 
 ## English
 
-FAI Share (`com.fai.share`) shares screen, audio and files between your own devices. Developer: FAI Software. There is no account, and no advertising,
+FAI Share (`com.faisoftware.share`) shares screen, audio and files between your own devices. Developer: FAI Software. There is no account, and no advertising,
 analytics or crash-reporting service has been added. Your screen, audio and files never reach us. The one exception is described below: technical
 diagnostics that the QR code reader (Google ML Kit) sends to Google.
 
